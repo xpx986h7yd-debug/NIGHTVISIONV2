@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Night Vision — Aperçu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
+  <style>
+    body { margin:0; background:#000; color:#fff; font-family:'Cinzel', serif; text-transform:uppercase; letter-spacing:.02em; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 24px; }
+    .hero { text-align:center; padding: 48px 0; }
+    .title { font-size: 44px; background: linear-gradient(90deg,#CC1010,#ff3b3b); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .band { position:relative; width:100%; height: 285px; overflow:hidden; }
+    .band img { width:100%; height:100%; object-fit:cover; opacity:.9; }
+    .overlay1 { position:absolute; inset:0; background: linear-gradient(to bottom, rgba(204,16,16,.4), transparent, rgba(0,0,0,.9)); }
+    .overlay2 { position:absolute; left:0; right:0; bottom:0; height:135px; filter:blur(30px); background: radial-gradient(circle at center, rgba(204,16,16,.9) 0%, rgba(204,16,16,.6) 30%, transparent 80%); }
+    .overlay3 { position:absolute; left:0; right:0; bottom:-30px; height:105px; filter:blur(80px); opacity:.9; background: radial-gradient(circle at center, rgba(204,16,16,.55) 0%, rgba(204,16,16,.25) 40%, transparent 90%); }
+    .cards { display:grid; grid-template-columns: repeat(3,1fr); gap:16px; margin:48px 0; }
+    .card { background:#0b0b0b; border:1px solid #262626; border-radius:16px; overflow:hidden; text-align:center; }
+    .card img { width:100%; height:220px; object-fit:cover; display:block; }
+    .cta { display:inline-block; margin:12px auto 18px; background:#CC1010; color:#fff; padding:10px 16px; border-radius:10px; text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="band">
+    <img src="assets/nightvision/ebeeaa61216e13f9916808c51a016f47-2.jpg" alt="Bandeau Night Vision" />
+    <div class="overlay1"></div>
+    <div class="overlay2"></div>
+    <div class="overlay3"></div>
+  </div>
+  <section class="hero">
+    <div class="wrap">
+      <h1 class="title">DISTRIBUTEURS AUTOMATIQUES DE LUNETTES</h1>
+      <p style="color:#c9c9c9; font-size:22px; margin-top:12px;">POUR CLUBS, BARS ET FESTIVALS</p>
+    </div>
+  </section>
+  <div class="wrap">
+    <div class="cards">
+      <div class="card">
+        <img src="assets/nightvision/distributeur_grand.png" alt="CLUBS">
+        <div>
+          <h3 style="color:#CC1010">CLUBS</h3>
+          <p style="color:#c9c9c9; font-size:12px;">IMPACT VISUEL FORT · GRANDE CAPACITÉ</p>
+          <a class="cta" href="#contact">ÉQUIPER SON CLUB</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/nightvision/distributeur_mini.png" alt="PETITS CLUBS / BARS">
+        <div>
+          <h3 style="color:#CC1010">PETITS CLUBS / BARS</h3>
+          <p style="color:#c9c9c9; font-size:12px;">FORMAT COMPACT · FAIBLE ENCOMBREMENT</p>
+          <a class="cta" href="#contact">ÉQUIPER SON CLUB</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/nightvision/distributeur_festival.png" alt="FESTIVALS">
+        <div>
+          <h3 style="color:#CC1010">FESTIVALS</h3>
+          <p style="color:#c9c9c9; font-size:12px;">MOBILE ET ROBUSTE · GRANDE AFFLUENCE</p>
+          <a class="cta" href="#contact">ÉQUIPER SON FESTIVAL</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
